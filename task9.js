@@ -1,4 +1,8 @@
-/**
-Задано ціле число n>0.
-Знайти факторіал числа n! (n! = 1 * 2 * … * n).
- */
+var n = 5;
+var factorial = 1;
+
+for (var i = 1; i <= n; i++) {
+    factorial *= i;
+}
+
+console.log(factorial);

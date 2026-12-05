@@ -1,6 +1,29 @@
-/**
-Напишіть код, який:
-1. За допомогою prompt отримує значення і зберігає їх до масиву.
-2. Закінчує введення, як тільки користувач вводить пустий рядок, не число чи нажимає "Скасувати".
-3. Виводить суму усіх значень масиву.
- */
+var arr = [];
+
+while (true) {
+    var value = prompt("Введіть число:");
+
+    if (value === null || value === "" || isNaN(value)) {
+        break;
+    }
+    arr[arr.length] = +value;
+}
+var sum = 0;
+for (var i = 0; i < arr.length; i++) {
+    sum += arr[i];
+}
+console.log(sum);var arr = [];
+while (true) {
+    var value = prompt("Введіть число:");
+
+    if (value === null || value === "" || isNaN(value)) {
+        break;
+    }
+
+    arr[arr.length] = +value;
+}
+var sum = 0;
+for (var i = 0; i < arr.length; i++) {
+    sum += arr[i];
+}
+console.log(sum);
